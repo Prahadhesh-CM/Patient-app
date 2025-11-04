@@ -1,0 +1,55 @@
+{
+  "doctors": [
+    { "id": 1, "name": "Dr. Priya Nair", "specialization": "Cardiologist", "contact": "9876543210" },
+    { "id": 2, "name": "Dr. Arun Kumar", "specialization": "Dermatologist", "contact": "9988776655" },
+    { "id": 3, "name": "Dr. Meera Joshi", "specialization": "General Physician", "contact": "9123456780" },
+    { "id": 4, "name": "Dr. Rohit Bhat", "specialization": "Neurologist", "contact": "9812345670" },
+    { "id": 5, "name": "Dr. Ananya Gupta", "specialization": "Endocrinologist", "contact": "9098765432" }
+  ],
+
+  "patients": [
+    { "id": 101, "name": "Rahul Sharma", "age": 32, "gender": "Male", "disease": "Fever", "doctorId": 1 },
+    { "id": 102, "name": "Sneha Iyer", "age": 28, "gender": "Female", "disease": "Allergy", "doctorId": 2 },
+    { "id": 103, "name": "Amit Verma", "age": 45, "gender": "Male", "disease": "Diabetes", "doctorId": 5 },
+    { "id": 104, "name": "Priya Desai", "age": 39, "gender": "Female", "disease": "Hypertension", "doctorId": 1 },
+    { "id": 105, "name": "Karan Patel", "age": 26, "gender": "Male", "disease": "Migraine", "doctorId": 4 },
+    { "id": 106, "name": "Nisha Menon", "age": 33, "gender": "Female", "disease": "Allergy", "doctorId": 2 },
+    { "id": 107, "name": "Vikram Singh", "age": 47, "gender": "Male", "disease": "Diabetes", "doctorId": 5 },
+    { "id": 108, "name": "Anjali Rao", "age": 30, "gender": "Female", "disease": "Fever", "doctorId": 3 },
+    { "id": 109, "name": "Rohit Malhotra", "age": 41, "gender": "Male", "disease": "Hypertension", "doctorId": 1 },
+    { "id": 110, "name": "Divya Pillai", "age": 29, "gender": "Female", "disease": "Skin Rash", "doctorId": 2 },
+    { "id": 111, "name": "Harish Kumar", "age": 52, "gender": "Male", "disease": "Fever", "doctorId": 3 },
+    { "id": 112, "name": "Meena Reddy", "age": 37, "gender": "Female", "disease": "Migraine", "doctorId": 4 },
+    { "id": 113, "name": "Suresh Babu", "age": 55, "gender": "Male", "disease": "Diabetes", "doctorId": 5 },
+    { "id": 114, "name": "Neha Sharma", "age": 31, "gender": "Female", "disease": "Allergy", "doctorId": 2 },
+    { "id": 115, "name": "Ravi Nair", "age": 44, "gender": "Male", "disease": "Hypertension", "doctorId": 1 },
+    { "id": 116, "name": "Pooja Das", "age": 25, "gender": "Female", "disease": "Fever", "doctorId": 3 },
+    { "id": 117, "name": "Deepak Singh", "age": 38, "gender": "Male", "disease": "Migraine", "doctorId": 4 },
+    { "id": 118, "name": "Tanya Kapoor", "age": 27, "gender": "Female", "disease": "Skin Rash", "doctorId": 2 },
+    { "id": 119, "name": "Ramesh Iyer", "age": 49, "gender": "Male", "disease": "Diabetes", "doctorId": 5 },
+    { "id": 120, "name": "Kavita Sen", "age": 35, "gender": "Female", "disease": "Hypertension", "doctorId": 1 }
+  ],
+
+  "appointments": [
+    { "id": 501, "patientId": 101, "doctorId": 1, "date": "2025-11-05", "status": "Scheduled" },
+    { "id": 502, "patientId": 102, "doctorId": 2, "date": "2025-11-06", "status": "Completed" },
+    { "id": 503, "patientId": 103, "doctorId": 5, "date": "2025-11-07", "status": "Scheduled" },
+    { "id": 504, "patientId": 104, "doctorId": 1, "date": "2025-11-08", "status": "Cancelled" },
+    { "id": 505, "patientId": 105, "doctorId": 4, "date": "2025-11-09", "status": "Scheduled" },
+    { "id": 506, "patientId": 106, "doctorId": 2, "date": "2025-11-10", "status": "Scheduled" },
+    { "id": 507, "patientId": 107, "doctorId": 5, "date": "2025-11-11", "status": "Completed" },
+    { "id": 508, "patientId": 108, "doctorId": 3, "date": "2025-11-12", "status": "Scheduled" },
+    { "id": 509, "patientId": 109, "doctorId": 1, "date": "2025-11-13", "status": "Completed" },
+    { "id": 510, "patientId": 110, "doctorId": 2, "date": "2025-11-14", "status": "Scheduled" },
+    { "id": 511, "patientId": 111, "doctorId": 3, "date": "2025-11-15", "status": "Scheduled" },
+    { "id": 512, "patientId": 112, "doctorId": 4, "date": "2025-11-16", "status": "Completed" },
+    { "id": 513, "patientId": 113, "doctorId": 5, "date": "2025-11-17", "status": "Scheduled" },
+    { "id": 514, "patientId": 114, "doctorId": 2, "date": "2025-11-18", "status": "Scheduled" },
+    { "id": 515, "patientId": 115, "doctorId": 1, "date": "2025-11-19", "status": "Completed" },
+    { "id": 516, "patientId": 116, "doctorId": 3, "date": "2025-11-20", "status": "Scheduled" },
+    { "id": 517, "patientId": 117, "doctorId": 4, "date": "2025-11-21", "status": "Cancelled" },
+    { "id": 518, "patientId": 118, "doctorId": 2, "date": "2025-11-22", "status": "Scheduled" },
+    { "id": 519, "patientId": 119, "doctorId": 5, "date": "2025-11-23", "status": "Scheduled" },
+    { "id": 520, "patientId": 120, "doctorId": 1, "date": "2025-11-24", "status": "Scheduled" }
+  ]
+}
